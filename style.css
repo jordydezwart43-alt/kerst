@@ -168,3 +168,22 @@ header {
         0 0 10px #cd853f,
         0 0 20px #deb887;
 }
+
+.dark {
+    background-image: none;
+    background-color: #121212;
+}
+
+.dark .shirts {
+    background-color: rgba(40, 40, 40, 0.8);
+    color: white;
+}
+
+.dark .intro {
+    background-color: rgba(40, 40, 40, 0.8);
+    color: white;
+}
+
+.dark .banner {
+    background-color: rgba(40, 40, 40, 0.8);
+}
